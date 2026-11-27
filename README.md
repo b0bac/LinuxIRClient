@@ -55,6 +55,11 @@
 
 ## 安装
 
+从 [Releases](https://github.com/b0bac/LinuxIRClient/releases) 下载（接收后建议核对 SHA256 与 Release 说明一致）：
+
+- **macOS（推荐）**：[ir-client-v0.2.0-mac.dmg](https://github.com/b0bac/LinuxIRClient/releases/download/v0.2.0/ir-client-v0.2.0-mac.dmg)（31 MB，零依赖）
+- **macOS / Linux**：[ir-client-v0.2.0-20261127.tar.gz](https://github.com/b0bac/LinuxIRClient/releases/download/v0.2.0/ir-client-v0.2.0-20261127.tar.gz)（312 KB，需 Python ≥ 3.10）
+
 ### 方式一：DMG（macOS，推荐）
 
 双击 DMG 挂载 → 将 IR-Client.app 拖入 Applications → 启动台打开。零依赖（内置 Python 运行时与全部组件）。首次打开：右键 app → 打开（未签名分发，仅一次）。
