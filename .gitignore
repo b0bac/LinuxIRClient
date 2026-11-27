@@ -1,0 +1,23 @@
+# 敏感数据：本机凭据库/密钥/快照/审计，严禁提交
+data/
+*.db
+*.db-wal
+*.db-shm
+.keyfile
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 前端
+web/node_modules/
+
+# 构建产物
+dist/
+build/
+*.spec
+
+# 系统
+.DS_Store

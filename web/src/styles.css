@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ir-bg: #070b12;
+  --color-ir-panel: #0d141f;
+  --color-ir-panel2: #111a28;
+  --color-ir-border: #1c2940;
+  --color-ir-fg: #c7d2e0;
+  --color-ir-dim: #64748b;
+  --color-ir-accent: #22d3ee;
+  --color-ir-green: #34d399;
+  --color-ir-red: #f87171;
+  --color-ir-orange: #fbbf24;
+  --font-mono: "SF Mono", ui-monospace, "JetBrains Mono", Menlo, Consolas, monospace;
+}
+
+html, body, #app {
+  height: 100%;
+  background: var(--color-ir-bg);
+  color: var(--color-ir-fg);
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+  font-size: 13px;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: #334155; }
+
+/* 页签栏 */
+.tabbar {
+  display: flex;
+  align-items: stretch;
+  gap: 2px;
+  border-bottom: 1px solid var(--color-ir-border);
+  background: var(--color-ir-panel);
+  padding: 0 12px;
+  overflow-x: auto;
+}
+.tab-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 14px;
+  color: var(--color-ir-dim);
+  cursor: pointer;
+  white-space: nowrap;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  transition: color 0.15s;
+}
+.tab-item:hover { color: var(--color-ir-fg); }
+.tab-item.active { color: var(--color-ir-accent); }
+.tab-item.active::after {
+  content: "";
+  position: absolute;
+  left: 8px; right: 8px; bottom: -1px;
+  height: 2px;
+  background: var(--color-ir-accent);
+  border-radius: 2px;
+  box-shadow: 0 0 8px rgba(34, 211, 238, 0.5);
+}
+
+/* 风险行 */
+.row-high { background: rgba(248, 113, 113, 0.08) !important; }
+.row-medium { background: rgba(251, 191, 36, 0.05) !important; }
+
+/* 面板 */
+.panel {
+  background: var(--color-ir-panel);
+  border: 1px solid var(--color-ir-border);
+  border-radius: 8px;
+}
+
+.mono { font-family: var(--font-mono); }
+
+/* 等宽代码块 */
+.code-block {
+  font-family: var(--font-mono);
+  background: #0a101a;
+  border: 1px solid var(--color-ir-border);
+  border-radius: 6px;
+  padding: 10px 12px;
+  white-space: pre-wrap;
+  word-break: break-all;
+  font-size: 12px;
+  line-height: 1.6;
+}
